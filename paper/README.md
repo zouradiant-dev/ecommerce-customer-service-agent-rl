@@ -1,5 +1,7 @@
 # arXiv Paper Package
 
+**Project period** 2026.07-2026.09
+
 **Title:** *Evidence-Bound Control for Verifiable Tool-Using Agents: A Stateful E-Commerce Customer-Service Study*  
 **Author:** Rui Zou  
 **Affiliation:** Harbin Institute of Technology  

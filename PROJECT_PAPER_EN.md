@@ -1,6 +1,6 @@
 # Evidence-Bound Policy Control for Reliable Tool-Using E-Commerce Customer-Service Agents
 
-> **Project paper / working draft — October 2026.** This manuscript reports a reproducible engineering study conducted on the repository's frozen v18 development suite. It has not been peer reviewed. The reported 98.17% result is a **system-level development result** for a frozen SFT adapter plus an external policy controller; it is not a held-out test result, a production-readiness claim, or evidence of a successful GRPO update.
+> **Project paper / working draft** (project period 2026.07-2026.09). This manuscript reports a reproducible engineering study conducted on the repository's frozen v18 development suite. It has not been peer reviewed. The reported 98.17% result is a **system-level development result** for a frozen SFT adapter plus an external policy controller; it is not a held-out test result, a production-readiness claim, or evidence of a successful GRPO update.
 
 ## Abstract
 
